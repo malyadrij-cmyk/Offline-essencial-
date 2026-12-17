@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.offline.essential.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "TitleScreenMixin",
+    "GameMenuScreenMixin",
+    "PlayerListEntryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
